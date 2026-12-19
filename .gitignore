@@ -1,0 +1,11 @@
+# Datasets (not included, see each project's README)
+image-classification-cnn/sportimages/
+image-classification-cnn/objetos/
+
+# Trained networks (the scripts retrain them in seconds to a minute)
+*.mat
+
+# OS / MATLAB
+.DS_Store
+Thumbs.db
+*.asv
