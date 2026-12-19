@@ -9,3 +9,7 @@ image-classification-cnn/objetos/
 .DS_Store
 Thumbs.db
 *.asv
+
+# Datasets used by butterfly-classification and mario-semantic-segmentation
+archive/
+dataset_mario/
